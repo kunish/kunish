@@ -6,25 +6,9 @@
 
 <p align="center">
 	<a href="https://github.com/abnormalhq">Abnormal</a>
-	 |
-	<a href="https://github.com/MetaCubeX/metacubexd">metacubexd</a>
-	 |
-	<a href="https://github.com/techprober">Techprober</a>
-	 |
-	<a href="https://github.com/kunish?tab=stars">Stars</a>
 </p>
 
 ---
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### Now
-
-- **[Abnormal](https://github.com/abnormalhq)** — a mail platform end to end: admin console, WebMail, API, desktop and mobile clients, on Cloudflare Workers and Stalwart.
-- **[metacubexd](https://github.com/MetaCubeX/metacubexd)** — the official Mihomo dashboard.
-- **[Techprober](https://github.com/techprober)** — homelab and infra tooling, like [mosdns-lxc-deploy](https://github.com/techprober/mosdns-lxc-deploy).
 
 ### Focus
 
@@ -47,26 +31,23 @@
 	<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
 </p>
 
-</td>
-<td width="45%" valign="top">
+---
 
+<div align="center">
 <a href="https://github.com/kunish">
 	<picture>
 		<source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=kunish&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&card_width=400" />
 		<img alt="Kunish's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=kunish&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&card_width=400" />
 	</picture>
 </a>
-
+<br />
 <a href="https://github.com/kunish">
 	<picture>
 		<source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=kunish&layout=compact&hide_border=true&theme=tokyonight&card_width=400&langs_count=8" />
 		<img alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kunish&layout=compact&hide_border=true&card_width=400&langs_count=8" />
 	</picture>
 </a>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
