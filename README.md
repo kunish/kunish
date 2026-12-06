@@ -5,7 +5,9 @@
 </p>
 
 <p align="center">
-	<a href="https://github.com/kunish?tab=repositories">Repositories</a>
+	<a href="https://github.com/abnormalhq">Abnormal</a>
+	 |
+	<a href="https://github.com/MetaCubeX/metacubexd">metacubexd</a>
 	 |
 	<a href="https://github.com/techprober">Techprober</a>
 	 |
@@ -18,21 +20,30 @@
 <tr>
 <td width="55%" valign="top">
 
+### Now
+
+- **[Abnormal](https://github.com/abnormalhq)** — a mail platform end to end: admin console, WebMail, API, desktop and mobile clients, on Cloudflare Workers and Stalwart.
+- **[metacubexd](https://github.com/MetaCubeX/metacubexd)** — the official Mihomo dashboard.
+- **[Techprober](https://github.com/techprober)** — homelab and infra tooling, like [mosdns-lxc-deploy](https://github.com/techprober/mosdns-lxc-deploy).
+
 ### Focus
 
-- Building developer tools and desktop apps that stay small and start fast.
-- Running API gateways, proxies, and edge networking with observability built in.
-- Working on local-first patterns — SQLite, sync engines, offline-capable UX.
+- Shipping products that stay small and start fast, from edge workers to native clients.
+- Proxy, DNS and edge networking on mihomo, sing-box and mosdns.
+- Running my own homelab, and keeping it boring.
 
 ### Toolbox
 
 <p>
 	<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+	<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+	<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 	<img alt="Vue" src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
 	<img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
 	<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
 	<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
 	<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+	<img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" />
 	<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
 </p>
 
